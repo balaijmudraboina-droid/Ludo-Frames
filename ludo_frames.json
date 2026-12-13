@@ -1,1 +1,32 @@
+{
+  "sheetUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/Ludo-Frames/main/frames_01.webp",
+  "frames": [
+    {
+      "id": "royal_gold",
+      "name": "Royal Gold",
+      "price": 1000,
+      "crop": { "x": 0.080, "y": 0.072, "w": 0.228, "h": 0.228 }
+    },
+    {
+      "id": "ludo_king",
+      "name": "Ludo King",
+      "price": 1500,
+      "crop": { "x": 0.388, "y": 0.036, "w": 0.225, "h": 0.264 }
+    },
+    {
+      "id": "neon_cyber",
+      "name": "Neon Cyber",
+      "price": 1200,
+      "crop": { "x": 0.692, "y": 0.068, "w": 0.232, "h": 0.232 }
+    },
+    {
+      "id": "ice_blizzard",
+      "name": "Ice Blizzard",
+      "price": 1200,
+      "crop": { "x": 0.023, "y": 0.394, "w": 0.224, "h": 0.214 }
+    },
+    {
+      "id": "fire_blaze",
+      "name": "Fire Blaze",
 
+      
