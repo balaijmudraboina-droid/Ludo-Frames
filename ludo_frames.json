@@ -1,65 +1,221 @@
 {
-  "sheetUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/Ludo-Frames/main/frames_01.webp",
+  "sheets": {
+    "sheet_1": "https://raw.githubusercontent.com/balaijmudraboina-droid/Ludo-Frames/main/frames_01.webp",
+    "sheet_2": "https://raw.githubusercontent.com/balaijmudraboina-droid/Ludo-Frames/main/frames_02.webp",
+    "sheet_3": "https://raw.githubusercontent.com/balaijmudraboina-droid/Ludo-Frames/main/frames_03.webp"
+  },
   "frames": [
     {
       "id": "royal_gold",
       "name": "Royal Gold",
       "price": 1000,
+      "sheet": "sheet_1",
       "crop": { "x": 0.080, "y": 0.072, "w": 0.228, "h": 0.228 }
     },
     {
       "id": "ludo_king",
       "name": "Ludo King",
       "price": 1500,
+      "sheet": "sheet_1",
       "crop": { "x": 0.388, "y": 0.036, "w": 0.225, "h": 0.264 }
     },
     {
       "id": "neon_cyber",
       "name": "Neon Cyber",
       "price": 1200,
+      "sheet": "sheet_1",
       "crop": { "x": 0.692, "y": 0.068, "w": 0.232, "h": 0.232 }
     },
     {
       "id": "ice_blizzard",
       "name": "Ice Blizzard",
       "price": 1200,
+      "sheet": "sheet_1",
       "crop": { "x": 0.023, "y": 0.394, "w": 0.224, "h": 0.214 }
     },
     {
       "id": "fire_blaze",
       "name": "Fire Blaze",
       "price": 1400,
+      "sheet": "sheet_1",
       "crop": { "x": 0.265, "y": 0.384, "w": 0.226, "h": 0.226 }
     },
     {
       "id": "emerald_luck",
       "name": "Emerald Luck",
       "price": 1200,
+      "sheet": "sheet_1",
       "crop": { "x": 0.508, "y": 0.394, "w": 0.222, "h": 0.212 }
     },
     {
       "id": "steampunk",
       "name": "Steampunk",
       "price": 1500,
+      "sheet": "sheet_1",
       "crop": { "x": 0.752, "y": 0.392, "w": 0.222, "h": 0.216 }
     },
     {
       "id": "champion_trophy",
       "name": "Champion Trophy",
       "price": 2000,
+      "sheet": "sheet_1",
       "crop": { "x": 0.060, "y": 0.688, "w": 0.272, "h": 0.250 }
     },
     {
       "id": "cosmic_galaxy",
       "name": "Cosmic Galaxy",
       "price": 1800,
+      "sheet": "sheet_1",
       "crop": { "x": 0.388, "y": 0.704, "w": 0.224, "h": 0.224 }
     },
     {
       "id": "traditional_wood",
       "name": "Traditional Wood",
       "price": 800,
+      "sheet": "sheet_1",
       "crop": { "x": 0.690, "y": 0.702, "w": 0.226, "h": 0.226 }
+    },
+
+    {
+      "id": "dragon_scale",
+      "name": "Dragon Scale",
+      "price": 2200,
+      "sheet": "sheet_2",
+      "crop": { "x": 0.072, "y": 0.056, "w": 0.246, "h": 0.246 }
+    },
+    {
+      "id": "diamond_luxe",
+      "name": "Diamond Luxe",
+      "price": 2500,
+      "sheet": "sheet_2",
+      "crop": { "x": 0.386, "y": 0.070, "w": 0.226, "h": 0.230 }
+    },
+    {
+      "id": "thunder_bolt",
+      "name": "Thunder Bolt",
+      "price": 1800,
+      "sheet": "sheet_2",
+      "crop": { "x": 0.684, "y": 0.072, "w": 0.238, "h": 0.230 }
+    },
+    {
+      "id": "sakura_blossom",
+      "name": "Sakura Blossom",
+      "price": 1500,
+      "sheet": "sheet_2",
+      "crop": { "x": 0.028, "y": 0.394, "w": 0.220, "h": 0.214 }
+    },
+    {
+      "id": "pirate_treasure",
+      "name": "Pirate Treasure",
+      "price": 1600,
+      "sheet": "sheet_2",
+      "crop": { "x": 0.268, "y": 0.382, "w": 0.228, "h": 0.230 }
+    },
+    {
+      "id": "pharaoh_gold",
+      "name": "Pharaoh Gold",
+      "price": 2000,
+      "sheet": "sheet_2",
+      "crop": { "x": 0.510, "y": 0.382, "w": 0.222, "h": 0.228 }
+    },
+    {
+      "id": "toxic_slime",
+      "name": "Toxic Slime",
+      "price": 1400,
+      "sheet": "sheet_2",
+      "crop": { "x": 0.752, "y": 0.386, "w": 0.222, "h": 0.226 }
+    },
+    {
+      "id": "crystal_amethyst",
+      "name": "Crystal Amethyst",
+      "price": 1800,
+      "sheet": "sheet_2",
+      "crop": { "x": 0.078, "y": 0.696, "w": 0.236, "h": 0.236 }
+    },
+    {
+      "id": "candy_pop",
+      "name": "Candy Pop",
+      "price": 1300,
+      "sheet": "sheet_2",
+      "crop": { "x": 0.384, "y": 0.700, "w": 0.232, "h": 0.230 }
+    },
+    {
+      "id": "shadow_ninja",
+      "name": "Shadow Ninja",
+      "price": 2200,
+      "sheet": "sheet_2",
+      "crop": { "x": 0.686, "y": 0.696, "w": 0.234, "h": 0.236 }
+    },
+
+    {
+      "id": "ocean_trident",
+      "name": "Ocean Trident",
+      "price": 1800,
+      "sheet": "sheet_3",
+      "crop": { "x": 0.080, "y": 0.056, "w": 0.234, "h": 0.244 }
+    },
+    {
+      "id": "solar_eclipse",
+      "name": "Solar Eclipse",
+      "price": 2400,
+      "sheet": "sheet_3",
+      "crop": { "x": 0.372, "y": 0.044, "w": 0.256, "h": 0.264 }
+    },
+    {
+      "id": "magma_lava",
+      "name": "Magma Lava",
+      "price": 1700,
+      "sheet": "sheet_3",
+      "crop": { "x": 0.690, "y": 0.074, "w": 0.224, "h": 0.226 }
+    },
+    {
+      "id": "phoenix_feather",
+      "name": "Phoenix Feather",
+      "price": 2500,
+      "sheet": "sheet_3",
+      "crop": { "x": 0.020, "y": 0.380, "w": 0.236, "h": 0.236 }
+    },
+    {
+      "id": "mecha_titan",
+      "name": "Mecha Titan",
+      "price": 2000,
+      "sheet": "sheet_3",
+      "crop": { "x": 0.272, "y": 0.394, "w": 0.216, "h": 0.214 }
+    },
+    {
+      "id": "jungle_vine",
+      "name": "Jungle Vine",
+      "price": 1400,
+      "sheet": "sheet_3",
+      "crop": { "x": 0.510, "y": 0.388, "w": 0.222, "h": 0.222 }
+    },
+    {
+      "id": "arctic_aurora",
+      "name": "Arctic Aurora",
+      "price": 1900,
+      "sheet": "sheet_3",
+      "crop": { "x": 0.742, "y": 0.378, "w": 0.240, "h": 0.238 }
+    },
+    {
+      "id": "royal_peacock",
+      "name": "Royal Peacock",
+      "price": 2300,
+      "sheet": "sheet_3",
+      "crop": { "x": 0.074, "y": 0.680, "w": 0.244, "h": 0.258 }
+    },
+    {
+      "id": "blood_vampire",
+      "name": "Blood Vampire",
+      "price": 2100,
+      "sheet": "sheet_3",
+      "crop": { "x": 0.382, "y": 0.694, "w": 0.236, "h": 0.240 }
+    },
+    {
+      "id": "golden_lotus",
+      "name": "Golden Lotus",
+      "price": 2200,
+      "sheet": "sheet_3",
+      "crop": { "x": 0.678, "y": 0.692, "w": 0.248, "h": 0.246 }
     }
   ]
 }
